@@ -11,6 +11,8 @@ fusion and architectural rendering.
 
 Live project: https://beyond-1618-lab.goldenhouse2.chatgpt.site/lab
 
+Three-minute process film: https://youtu.be/lmvep5BkoDM?is=ifMfDBP97jH-mXKn
+
 ## Previous workshop
 
 `Workshop 2_APIs_CLIP_YOLO_SAM.ipynb` is preserved as an earlier coursework

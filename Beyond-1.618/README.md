@@ -11,6 +11,10 @@ three-dimensional fragments, and fused into inhabitable spatial structures.
 
 https://beyond-1618-lab.goldenhouse2.chatgpt.site/lab
 
+## Three-minute process film
+
+https://youtu.be/lmvep5BkoDM?is=ifMfDBP97jH-mXKn
+
 ## Research workflow
 
 1. Scrape and normalise 300 public-domain artwork records.
