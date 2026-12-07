@@ -15,5 +15,11 @@ The archive is organised as:
 07_source_references/
 ```
 
-The public OneDrive URL will be added after the archive upload.
+Public OneDrive archive:
+
+https://1drv.ms/u/c/cc7e3ca210bb188c/IQAjjZWUJHjrSJ61HkG3lOLhAcN1aa0wr831ZLVtyxb1s-s?e=tZdtIJ
+
+GitHub Release mirror:
+
+https://github.com/2jiaaaaxiGao3/Homework/releases/tag/dataset-v1
 

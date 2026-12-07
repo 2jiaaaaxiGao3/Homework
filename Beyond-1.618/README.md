@@ -87,7 +87,13 @@ Then open `http://localhost:8000/lab.html`.
 
 ## Public dataset
 
-The public OneDrive dataset link will be added here after the archive upload.
+The complete public dataset archive is available on OneDrive:
+
+https://1drv.ms/u/c/cc7e3ca210bb188c/IQAjjZWUJHjrSJ61HkG3lOLhAcN1aa0wr831ZLVtyxb1s-s?e=tZdtIJ
+
+A GitHub Release mirror is also available for direct download:
+
+https://github.com/2jiaaaaxiGao3/Homework/releases/tag/dataset-v1
 
 ## Notes
 
