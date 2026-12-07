@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beyond 1.618: a live research workflow from scraped art and sculpture datasets to analysis, interfaces and spatial outcomes.">
+  <title>Composition Lab · Beyond 1.618</title>
+  <link rel="stylesheet" href="styles.css?v=115">
+</head>
+<body class="lab-page">
+  <header class="lab-header">
+    <a class="wordmark dark" href="index.html">φ / 1.618之外</a>
+    <div class="lab-title">
+      <span>COMPOSITION LAB</span>
+      <span class="sample-label">CORPUS / 300 · ALL SAMPLES ACTIVE</span>
+    </div>
+    <a class="quiet-link" href="index.html">返回首页</a>
+  </header>
+
+  <nav class="research-pipeline" aria-label="Eight-stage research workflow">
+    <button class="active" type="button" data-flow-stage="0"><b>01</b><span>Scraped Datasets</span><small>600 connected records</small></button>
+    <i></i><button type="button" data-flow-stage="1"><b>02</b><span>Visual Analysis</span><small>Artwork / φ</small></button>
+    <i></i><button type="button" data-flow-stage="2"><b>03</b><span>Composition Interface</span><small>Twin / Three works</small></button>
+    <i></i><button type="button" data-flow-stage="3"><b>04</b><span>Translation Interface</span><small>Eight prototypes</small></button>
+    <i></i><button type="button" data-flow-stage="4"><b>05</b><span>Scheme Interface</span><small>A / B / C</small></button>
+    <i></i><button type="button" data-flow-stage="5"><b>06</b><span>Live 3D Process</span><small>Parameters → space</small></button>
+    <i></i><button type="button" data-flow-stage="6"><b>07</b><span>Immersive Interface</span><small>Walk / sculpture trace</small></button>
+    <i></i><button type="button" data-flow-stage="7"><b>08</b><span>Final Outcomes</span><small>Atlas / live score</small></button>
+  </nav>
+  <div id="pipelineState" class="pipeline-state" aria-live="polite"></div>
+
+  <section class="flow-hero" aria-labelledby="flowHeroTitle">
+    <div class="flow-hero-copy">
+      <span id="flowHeroEyebrow">CHAPTER 01 / CORPUS</span>
+      <h1 id="flowHeroTitle">数据集与主画作</h1>
+      <p id="flowHeroDeck">从公版艺术史资料库选择生成链的主样本，并建立本次实验的数据起点。</p>
+    </div>
+    <div class="flow-hero-instrument" aria-hidden="true">
+      <svg viewBox="0 0 260 160">
+        <g class="instrument-grid"><rect x="30" y="20" width="200" height="120"/><path d="M106 20V140M30 66H230"/></g>
+        <path class="instrument-spiral" d="M106 66C106 20 184 20 184 66C184 140 76 140 76 69C76 25 30 25 30 69"/>
+        <g class="instrument-cross"><circle cx="106" cy="66" r="7"/><path d="M90 66H122M106 50V82"/></g>
+      </svg>
+      <span><b id="flowHeroCode">01</b> / 08</span>
+    </div>
+  </section>
+
+  <aside class="flow-lineage" aria-label="当前生成谱系">
+    <div><span>01 / 主画作</span><strong id="lineageInput">等待选择</strong></div><i></i>
+    <div><span>02 / 构图混合</span><strong id="lineageMix">等待匹配</strong></div><i></i>
+    <div><span>03 / 建筑方案</span><strong id="lineageScheme">等待生成</strong></div><i></i>
+    <div><span>04 / 空间输出</span><strong id="lineageOutput">等待输出</strong></div>
+  </aside>
+
+  <nav class="process-evidence" aria-label="Process evidence for the three-minute film">
+    <div class="process-evidence-intro"><span>PROCESS EVIDENCE</span><strong>Dataset → Analysis → Interface → Live Process → Outcomes</strong></div>
+    <button class="active" type="button" data-evidence-stage="0"><span>01</span><b>Scraped Datasets</b><small>300 artworks + 300 sculptures</small></button>
+    <button type="button" data-evidence-stage="1"><span>02</span><b>Analysis</b><small>φ relations + visual variables</small></button>
+    <button type="button" data-evidence-stage="2"><span>03</span><b>Interfaces</b><small>Select, blend and translate</small></button>
+    <button type="button" data-evidence-stage="5"><span>04</span><b>Live Process</b><small>Inputs update 3D in real time</small></button>
+    <button type="button" data-evidence-stage="7"><span>05</span><b>Final Outcomes</b><small>Model, walk, atlas and sound</small></button>
+  </nav>
+
+  <div id="stageCurtain" class="stage-curtain" aria-hidden="true"><span>RECALIBRATING</span><strong id="stageCurtainTitle">数据集与主画作</strong><i></i></div>
+  <div id="cursorAura" class="cursor-aura" aria-hidden="true"></div>
+
+  <main class="lab-shell">
+    <section id="archivePanel" class="archive-panel" data-flow-anchor="0" data-stage-label="01 / 数据读取" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <p class="section-index">A</p>
+        <div>
+          <h1 id="archive-title">01 / 公版画作资料库 · 04 / 选择主画作</h1>
+          <p>先从统一资料库选择主样本；确认后再进入标准化数据提取。</p>
+        </div>
+      </div>
+      <section class="scrape-record" aria-labelledby="scrape-record-title">
+        <header>
+          <span>DATA ACQUISITION / SCRAPED + NORMALISED</span>
+          <h2 id="scrape-record-title">Two linked historical corpora establish the project evidence base.</h2>
+          <p>Public museum and open-collection records are cleaned into consistent fields before any formal analysis begins.</p>
+        </header>
+        <div class="scrape-corpus-grid">
+          <article>
+            <div><span>ARTWORK CORPUS</span><strong>300</strong></div>
+            <h3>Public-domain artworks</h3>
+            <p>Image records spanning periods, media and compositional systems.</p>
+            <ul><li>IMAGE</li><li>TITLE</li><li>ARTIST</li><li>DATE</li><li>DIMENSIONS</li><li>STYLE</li></ul>
+            <div class="corpus-actions">
+              <button type="button" data-corpus-jump="artworks">Browse artwork records</button>
+              <button type="button" data-corpus-view-all="artworks">View All Database</button>
+            </div>
+          </article>
+          <article>
+            <div><span>SCULPTURE CORPUS</span><strong>300</strong></div>
+            <h3>Historical sculpture objects</h3>
+            <p>Cut-out object records linked by period, material and morphological traits.</p>
+            <ul><li>IMAGE</li><li>OBJECT</li><li>DATE</li><li>MATERIAL</li><li>PERIOD</li><li>TRAIT</li></ul>
+            <div class="corpus-actions">
+              <a href="sculpture-corpus.html">Open sculpture corpus</a>
+              <a href="sculpture-corpus.html?view=all">View All Database</a>
+            </div>
+          </article>
+        </div>
+        <ol class="scrape-pipeline" aria-label="Dataset processing pipeline"><li><b>01</b><span>SCRAPE</span></li><li><b>02</b><span>CLEAN</span></li><li><b>03</b><span>NORMALISE</span></li><li><b>04</b><span>LINK</span></li></ol>
+      </section>
+      <div class="artwork-corpus-toolbar"><label for="artworkSearch">检索画作</label><input id="artworkSearch" type="search" placeholder="输入作品、作者、编号或年代"><span id="artworkCount" aria-live="polite">300 / 300 幅真实画作</span><button id="viewAllArtworks" class="view-all-database" type="button">View All Database</button></div>
+      <div id="sampleGrid" class="sample-grid artwork-grid" aria-label="300 幅公版画作"></div>
+      <button id="confirmArtworkButton" class="confirm-artwork-button" type="button">确认画作并查看独立分析</button>
+      <p class="demo-note">作品图像来自 Wikimedia Commons。黄金分割标记为本项目的构图分析，不代表已证实的艺术家创作意图。</p>
+    </section>
+
+    <section class="comparison-panel" aria-labelledby="comparison-title">
+      <div class="section-heading compact">
+        <p class="section-index">B</p>
+        <div>
+          <h2 id="comparison-title">原画与黄金关系分离分析</h2>
+          <p id="pairSummary">左侧始终保持原画纯净；右侧单独展示黄金分割和构图提取结果。</p>
+        </div>
+      </div>
+
+      <div class="analysis-pair" id="extractionStage" data-flow-anchor="1" data-stage-label="02 / 关系提取">
+        <figure class="analysis-panel original-panel">
+          <figcaption><span>01 / ORIGINAL WORK</span><strong id="labelA">WORK / —</strong></figcaption>
+          <svg id="originalCanvas" viewBox="0 0 720 520" role="img" aria-label="不含任何分析线的原始画作"><g id="originalArtworkLayer"></g></svg>
+          <a class="source-link" id="artSourceLink" href="#" target="_blank" rel="noreferrer">查看原始图像来源</a>
+        </figure>
+        <figure class="analysis-panel extraction-panel">
+          <figcaption><span>02 / EXTRACTED φ-RELATIONS</span><strong>黄金关系独立图层</strong></figcaption>
+          <svg id="analysisCanvas" viewBox="0 0 720 520" role="img" aria-labelledby="analysisTitle analysisDesc">
+            <title id="analysisTitle">黄金关系与构图元素独立分析</title>
+            <desc id="analysisDesc">在独立画布中显示黄金分割网格、主体轮廓、显著性和构图路径。</desc>
+            <g id="artworkLayer"></g><g id="saliencyLayer"></g><g id="compositionLayer"></g>
+            <g id="goldenLayer" class="overlay-layer"></g><g id="pathLayer"></g><g id="directionLayer"></g>
+          </svg>
+          <div class="overlay-controls" aria-label="分析图层">
+            <button class="layer-button active" type="button" data-layer="goldenLayer" aria-pressed="true">黄金关系</button>
+            <button class="layer-button active" type="button" data-layer="saliencyLayer" aria-pressed="true">显著性</button>
+            <button class="layer-button active" type="button" data-layer="pathLayer" aria-pressed="true">构图路径</button>
+            <button class="layer-button active" type="button" data-layer="directionLayer" aria-pressed="true">方向</button>
+          </div>
+        </figure>
+      </div>
+
+      <div class="metrics" aria-live="polite">
+        <div><span>画幅比例</span><strong id="metricPhi">—</strong></div>
+        <div><span>与 φ 的差值</span><strong id="metricPhiDelta">—</strong></div>
+        <div><span>构图元素</span><strong id="metricConflict">—</strong></div>
+      </div>
+
+      <div id="mixStage" class="twin-panel" data-flow-anchor="2" data-stage-label="03 / 构图合成" aria-labelledby="twin-title">
+        <div class="twin-copy">
+          <span id="twin-title">05 / 寻找孪生画作或选择三幅画混合</span>
+          <strong id="twinScore">—</strong>
+          <small>比较主体位置、曲率、对称性、运动方向与地平线。</small>
+        </div>
+        <label class="twin-select-label">孪生画作<select id="twinSelect"></select></label>
+        <button id="findTwinButton" type="button">搜索最相似构图</button>
+        <label class="blend-control" for="blendWeight"><span>孪生影响比例</span><output id="blendOutput">35%</output><input id="blendWeight" type="range" min="0" max="100" value="35"></label>
+      </div>
+
+      <section class="triple-mixer" aria-labelledby="triple-title">
+        <div class="mixer-mode" role="group" aria-label="混合模式">
+          <button class="active" type="button" data-mix-mode="twin">两幅孪生混合</button>
+          <button type="button" data-mix-mode="triple">三幅画混合</button>
+        </div>
+        <div class="third-source" id="thirdSource" hidden>
+          <label for="thirdSelect"><span id="triple-title">第三幅画作</span><select id="thirdSelect"></select></label>
+          <label for="thirdWeight"><span>第三画作权重</span><output id="thirdWeightOutput">20%</output><input id="thirdWeight" type="range" min="5" max="45" value="20"></label>
+        </div>
+        <div id="mixFormula" class="mix-formula" aria-live="polite"></div>
+      </section>
+
+      <section id="compositeStage" class="composite-stage" aria-labelledby="composite-title">
+        <div class="pipeline-heading"><div><span>06 / SYNTHETIC COMPOSITION DNA</span><h3 id="composite-title">生成合成构图基因</h3></div><p>不是叠加图片，而是按权重计算六维构图向量，作为八类构件的共同输入。</p></div>
+        <div class="composite-layout"><svg id="compositeGene" viewBox="0 0 720 260" role="img" aria-label="合成构图基因图"></svg><div id="compositeReadout" class="composite-readout"></div></div>
+      </section>
+
+    </section>
+
+    <aside class="translation-panel" aria-labelledby="translation-title">
+      <div class="section-heading compact">
+        <p class="section-index">C</p>
+        <div>
+          <h2 id="translation-title">生成链：从数据到一座建筑</h2>
+          <p>黄金分割建立秩序，画作特征驱动形变，密度场组织构件，功能分区保证空间可用。</p>
+        </div>
+      </div>
+
+      <section id="componentStage" class="diagram-entry-section" data-flow-anchor="3" data-stage-label="04 / 构件转译" aria-labelledby="diagram-entry-title">
+        <div class="diagram-entry-copy"><span>07 / EIGHT COMPONENT FAMILIES</span><h3 id="diagram-entry-title">八类构件分别生成</h3><p>路径、楼板、墙体、屋顶、房间、桁架、核心筒与立面分别接受合成基因，再进入建筑组合。</p><div class="diagram-entry-actions"><a id="translationLink" href="translation.html">打开八类构件生成图谱</a><a class="secondary" href="sculpture-corpus.html">打开 340 件雕塑年代数据库</a></div></div>
+        <svg class="diagram-entry-preview" viewBox="0 0 720 270" aria-hidden="true">
+          <g fill="none" stroke="#d94f9c" stroke-width="2"><rect x="30" y="30" width="210" height="210"/><line x1="110" y1="30" x2="110" y2="240"/><line x1="30" y1="110" x2="240" y2="110"/><path d="M110 110C110 35 240 35 240 110C240 240 75 240 75 115C75 30 30 30 30 115"/></g>
+          <g stroke="#b7b7bd" stroke-dasharray="5 5"><line x1="270" y1="135" x2="430" y2="135"/></g><circle cx="350" cy="135" r="7" fill="#d94f9c"/>
+          <g transform="translate(455 32)" fill="rgba(218,79,156,.12)" stroke="#d94f9c"><path d="M0 165L105 215L230 150L125 105Z"/><path d="M0 165V90L125 28V105"/><path d="M125 28L230 76V150"/><path d="M26 151V76M62 168V59M100 186V41M154 91V181M193 108V168"/><path d="M18 105C70 34 170 20 224 85" stroke="#73bcc4" stroke-width="3"/></g>
+          <g font-family="Arial" font-size="11" fill="#777"><text x="30" y="260">GOLDEN RELATION</text><text x="313" y="122">TRANSFORM</text><text x="518" y="260">BUILDING PART</text></g>
+        </svg>
+        <div class="passport-heading"><span>八类构件数据身份证</span><small>数值来自第 06 步合成构图基因</small></div>
+        <div id="componentPassportGrid" class="component-passports"></div>
+      </section>
+
+      <section class="prototype-section" aria-labelledby="prototype-title" hidden>
+        <div class="pipeline-heading">
+          <div><span>06 / ONE-TO-ONE TRANSLATION</span><h3 id="prototype-title">黄金关系—建筑部件一一对应</h3></div>
+          <p>每一项独立展示数据来源与建筑结果；点击后在下方三维模型中单独检查该构件，最后才组合整体。</p>
+        </div>
+        <div class="mapping-key"><span>黄金分割 / 画作特征</span><i>生成</i><span>独立建筑构件</span></div>
+        <div class="prototype-workbench">
+          <div id="prototypeButtons" class="prototype-buttons" aria-label="构件原型列表"></div>
+          <div class="prototype-preview" hidden>
+            <svg id="prototypeCanvas" viewBox="0 0 720 360" role="img" aria-labelledby="prototypeCanvasTitle prototypeCanvasDesc">
+              <title id="prototypeCanvasTitle">独立建筑构件原型</title>
+              <desc id="prototypeCanvasDesc">当前选中构件的数据来源和形态生成实验。</desc>
+              <g id="prototypeGeometry"></g>
+            </svg>
+            <div class="prototype-caption">
+              <strong id="prototypeName">路径原型</strong>
+              <span id="prototypeSource">构图路径 + 画面运动方向</span>
+            </div>
+            <p id="prototypeRule" class="prototype-rule"></p>
+          </div>
+        </div>
+        <button id="regenerateButton" class="secondary-button" type="button">生成新的三维建筑变体</button>
+      </section>
+
+      <section class="density-section" aria-labelledby="density-title" hidden>
+        <div class="pipeline-heading">
+          <div><span>07 / FIELD + PROGRAM</span><h3 id="density-title">构图密度场与功能分区</h3></div>
+          <p>所有构件围绕同一张场组织，而不是随机堆叠。</p>
+        </div>
+        <div class="density-workbench">
+          <div class="density-map-shell">
+            <svg id="densityCanvas" viewBox="0 0 720 430" role="img" aria-label="黄金关系、显著性和构图路径叠加密度场">
+              <defs><filter id="fieldBlur"><feGaussianBlur stdDeviation="24"></feGaussianBlur></filter></defs>
+              <g id="densityGeometry"></g>
+            </svg>
+            <div class="density-legend"><span><i class="density-high"></i>高密度 / 公共核心</span><span><i class="density-mid"></i>中密度 / 使用空间</span><span><i class="density-low"></i>低密度 / 开放景观</span><span><i class="density-gap"></i>断裂 / 庭院开口</span></div>
+          </div>
+          <div class="density-controls">
+            <div class="control-group compact"><label for="goldenFieldWeight"><span>黄金交点</span><output id="goldenFieldOutput">60%</output></label><input id="goldenFieldWeight" type="range" min="0" max="100" value="60"></div>
+            <div class="control-group compact"><label for="saliencyFieldWeight"><span>显著性峰值</span><output id="saliencyFieldOutput">78%</output></label><input id="saliencyFieldWeight" type="range" min="0" max="100" value="78"></div>
+            <div class="control-group compact"><label for="pathFieldWeight"><span>构图路径密度</span><output id="pathFieldOutput">54%</output></label><input id="pathFieldWeight" type="range" min="0" max="100" value="54"></div>
+            <div class="program-table" aria-label="功能分区规则">
+              <div><b>高</b><span>大厅 / 中庭 / 核心筒</span></div>
+              <div><b>中</b><span>展厅 / 工作室 / 温室</span></div>
+              <div><b>低</b><span>入口广场 / 景观 / 开放空间</span></div>
+              <div><b>连接</b><span>走廊 / 坡道 / 连桥</span></div>
+              <div><b>断裂</b><span>庭院 / 采光井 / 建筑开口</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="schemeStage" class="scheme-comparison" data-flow-anchor="4" data-stage-label="05 / 方案比较" aria-labelledby="scheme-title">
+        <div class="pipeline-heading"><div><span>08–09 / THREE ARCHITECTURAL CANDIDATES</span><h3 id="scheme-title">产生三个建筑方案 · 对比并选择</h3></div><p>三个方案使用同一合成基因，只改变秩序、公共性与曲率的优先级。</p></div>
+        <div class="scheme-grid">
+          <button type="button" data-scheme="A"><svg viewBox="0 0 320 190" aria-hidden="true"></svg><span><b>A / 结构优先</b><small>高秩序 · 低曲率 · 清晰柱网</small></span></button>
+          <button class="active" type="button" data-scheme="B"><svg viewBox="0 0 320 190" aria-hidden="true"></svg><span><b>B / 空间优先</b><small>公共中庭 · 连续楼板 · 均衡形变</small></span></button>
+          <button type="button" data-scheme="C"><svg viewBox="0 0 320 190" aria-hidden="true"></svg><span><b>C / 曲率优先</b><small>连续屋顶 · 长路径 · 高形变</small></span></button>
+        </div>
+        <p id="schemeDecision" class="scheme-decision">已选择 B / 空间优先，进入平面、剖面与三维生成。</p>
+        <div class="blender-launch" aria-labelledby="blender-launch-title">
+          <div class="blender-launch-copy"><span><i></i> MESHY 7.1 / GENERATIVE 3D READY</span><h4 id="blender-launch-title">雕塑语料生成的连续孔隙建筑</h4><p>以历史雕塑的孔洞、侵蚀、褶皱和材料色为语料，消除人脸与人体辨识，生成可进入的拱洞、塔、连桥与连续壳体。</p></div>
+          <div class="blender-launch-flow" aria-label="Meshy生成流程"><b>SCULPTURE CORPUS</b><em>→</em><b>MORPHOLOGY FUSION</b><em>→</em><b>TEXTURED GLB</b></div>
+          <div class="blender-launch-actions"><button id="viewBlenderSample" type="button">载入当前画作的雕塑建筑</button><button id="generateBlenderCurrent" class="secondary" type="button">重新载入对应模型</button></div>
+        </div>
+      </section>
+
+      <section id="outputStage" class="assembly-section" data-flow-anchor="5" data-stage-label="06 / 空间输出" aria-labelledby="assembly-title">
+        <div class="pipeline-heading">
+          <div><span>08–12 / LIVE 3D ASSEMBLY + OUTPUT</span><h3 id="assembly-title">一座可旋转的完整三维建筑</h3></div>
+          <p>主画作控制骨架；孪生画作控制屋顶、附属空间、连桥、立面和材料。参数变化实时进入模型。</p>
+        </div>
+        <section class="site-matcher" aria-labelledby="site-matcher-title">
+          <div><span>SITE TILE MATCHING</span><h4 id="site-matcher-title">构图基因—城市条件匹配</h4><p>以方向、密度、连通性、开放度、地块比例和景观边界六项特征，为当前建筑推荐场地。</p></div>
+          <div id="siteMatchGrid" class="site-match-grid"></div>
+        </section>
+        <section class="live-process-monitor" aria-labelledby="live-monitor-title">
+          <header><span><i></i> LIVE PROCESS / DEPENDENCY MONITOR</span><h4 id="live-monitor-title">Every decision remains visible in the generated space.</h4><p>Change an artwork, blend, scheme or view: the active lineage below updates with the 3D result.</p></header>
+          <div class="live-monitor-grid">
+            <div><span>PRIMARY INPUT</span><strong id="monitorPrimary">—</strong></div>
+            <div><span>SECONDARY INPUT</span><strong id="monitorTwin">—</strong></div>
+            <div><span>COMPONENT SET</span><strong id="monitorComponents">—</strong></div>
+            <div><span>SCHEME</span><strong id="monitorScheme">—</strong></div>
+            <div><span>ACTIVE OUTPUT</span><strong id="monitorView">—</strong></div>
+          </div>
+        </section>
+        <div class="assembly-layout">
+          <div class="assembly-controls">
+            <div class="mix-summary"><span>主画作 / 骨架</span><strong id="primaryShare">65%</strong><span>孪生画作 / 表皮</span><strong id="twinShare">35%</strong></div>
+            <div class="control-group"><label for="theoryWeight"><span>黄金秩序权重</span><output id="theoryOutput">62%</output></label><input id="theoryWeight" type="range" min="0" max="100" value="62"></div>
+            <div class="control-group"><label for="conflictWeight"><span>画作形变强度</span><output id="conflictOutput">48%</output></label><input id="conflictWeight" type="range" min="0" max="100" value="48"></div>
+            <div class="control-group"><label for="densityWeight"><span>构件组合密度</span><output id="densityOutput">68%</output></label><input id="densityWeight" type="range" min="25" max="100" value="68"></div>
+            <div class="control-group"><label for="orbitWeight"><span>观察视角</span><output id="orbitOutput">32°</output></label><input id="orbitWeight" type="range" min="15" max="55" value="32"></div>
+            <div class="morphology-control" aria-label="画作元素控制"><span>参与形变的画作元素</span><div id="elementButtons" class="element-buttons"></div></div>
+            <button id="assembleButton" class="primary-button" type="button">返回完整三维建筑</button>
+            <p id="assemblyStatus" class="assembly-status ready" aria-live="polite">实时组合：八类构件共享同一密度场。</p>
+          </div>
+
+          <div class="space-stage">
+        <div class="output-toolbar">
+          <div id="viewButtons" class="view-buttons" aria-label="输出视图">
+            <button type="button" data-view="plan">平面</button>
+            <button type="button" data-view="section">剖面</button>
+            <button type="button" data-view="analytic">生成三维</button>
+            <button class="active" type="button" data-view="model">三维实体复原</button>
+            <button type="button" data-view="sculpture">雕塑形态建筑</button>
+            <button type="button" data-view="site">场地</button>
+          </div>
+          <div class="detail-tools" aria-label="细节查看">
+            <button id="zoomOutButton" type="button" aria-label="缩小">−</button>
+            <output id="zoomOutput">100%</output>
+            <button id="zoomInButton" type="button" aria-label="放大">＋</button>
+            <button id="resetViewButton" type="button">复位</button>
+            <button id="expandViewButton" type="button">全屏细节</button>
+          </div>
+        </div>
+        <div id="sculptureMorphControls" class="sculpture-morph-controls" hidden>
+          <div><span>SCULPTURE → ARCHITECTURE</span><strong>真实模型形态重组</strong></div>
+          <label hidden>模型数量<select id="sculptureCount"><option value="2">2 个</option><option value="3" selected>3 个</option><option value="4">4 个</option><option value="5">5 个</option></select></label>
+          <label hidden>扭曲强度<input id="sculptureTwist" type="range" min="0" max="100" value="58"><output id="sculptureTwistOutput">58%</output></label>
+          <label hidden>切片错位<input id="sculptureSlice" type="range" min="0" max="100" value="42"><output id="sculptureSliceOutput">42%</output></label>
+          <button id="remixSculptureButton" type="button" hidden>换一组并重新组合</button>
+          <div class="blender-engine"><span id="blenderStatus" data-state="checking">MESHY 7.1 · 载入模型</span><button id="blenderFuseButton" type="button" disabled>查看生成实体</button></div>
+        </div>
+        <div id="siteControls" class="site-controls" hidden>
+          <label>场地类型<select id="siteType"><option value="waterfront">河岸工业区</option><option value="rooftop">城市屋顶</option><option value="brownfield">旧厂区</option><option value="courtyard">密集街区内院</option><option value="parkedge">城市公园边界</option><option value="transit">交通基础设施节点</option></select></label>
+          <label class="site-upload">上传真实场地图片<input id="siteUpload" type="file" accept="image/*"></label>
+        </div>
+        <div class="viewport-shell">
+          <img id="blenderPreviewStill" src="assets/generated/meshy/turntable/frame-00.webp?build=1" alt="可左右拖动旋转的 Meshy 连续孔隙建筑体" draggable="false" hidden>
+          <canvas id="realThreeCanvas" width="1440" height="900" aria-label="带真实材质和光照的实体建筑模型" hidden></canvas>
+          <canvas id="threeCanvas" width="1440" height="900" aria-label="可旋转的生成三维建筑"></canvas>
+          <svg id="spaceCanvas" viewBox="0 0 720 560" role="img" aria-labelledby="spaceTitle spaceDesc" hidden>
+          <title id="spaceTitle">由构图数据生成的建筑景观</title>
+          <desc id="spaceDesc">构件原型、空间簇、路径网络和场地景观组成的完整建筑系统。</desc>
+          <defs>
+            <linearGradient id="floorGradient" x1="0" x2="1">
+              <stop offset="0" stop-color="#22262b"></stop>
+              <stop offset="1" stop-color="#111317"></stop>
+            </linearGradient>
+            <linearGradient id="roofGradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e4c99b"></stop>
+              <stop offset=".46" stop-color="#ba8c68"></stop>
+              <stop offset="1" stop-color="#6f5a55"></stop>
+            </linearGradient>
+            <linearGradient id="wallGradient" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#647782"></stop>
+              <stop offset="1" stop-color="#26333c"></stop>
+            </linearGradient>
+            <linearGradient id="glassGradient" x1="0" x2="1">
+              <stop offset="0" stop-color="#112733"></stop>
+              <stop offset=".5" stop-color="#4b7c87"></stop>
+              <stop offset="1" stop-color="#17252c"></stop>
+            </linearGradient>
+            <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+              <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000" flood-opacity=".34"></feDropShadow>
+            </filter>
+          </defs>
+          <g id="spaceGeometry"></g>
+          </svg>
+          <div id="orbitHint" class="orbit-hint">拖动旋转 · 滚轮缩放 · 双击复位</div>
+          <div id="modelModeBadge" class="model-mode-badge"><strong>完整建筑</strong><span>八类构件 / 统一密度场</span></div>
+          <div id="geometrySignature" class="geometry-signature"></div>
+        </div>
+        <div class="space-caption">
+          <span id="spaceName">等待配对</span>
+          <span id="sceneCaption">SINGLE BUILDING / VOLUMETRIC MODEL</span>
+        </div>
+        <div class="walk-help" id="walkHelp" hidden></div>
+          </div>
+        </div>
+
+        <div class="output-support-grid">
+          <div class="system-legend" aria-label="空间系统图例">
+            <span><i class="legend-swatch roof"></i>连续屋顶</span>
+            <span><i class="legend-swatch facade"></i>实体立面</span>
+            <span><i class="legend-swatch glazing"></i>采光开口</span>
+            <span><i class="legend-swatch ramp"></i>整合坡道</span>
+            <span><i class="legend-swatch void"></i>中央庭院</span>
+          </div>
+          <div class="export-actions">
+            <button id="exportSvgButton" type="button">导出当前图纸 SVG</button>
+            <button id="exportObjButton" type="button">导出建筑模型 OBJ</button>
+          </div>
+          <div class="rule-list">
+            <p>当前生成谱系 / 数据 → 构件 → 建筑</p>
+            <ul id="ruleList">
+              <li>主体偏移 → 核心空间位置</li>
+              <li>显著点序列 → 路径折转</li>
+              <li>结构冲突 → 开口与裂缝</li>
+            </ul>
+          </div>
+        </div>
+
+        <section id="walkthroughStage" class="walkthrough-stage" data-flow-anchor="6" data-stage-label="07 / 第一视角与雕塑溯源" aria-labelledby="walkthrough-title">
+          <div class="walkthrough-heading"><div><span>IMMERSIVE SCULPTURE WALK</span><h3 id="walkthrough-title">进入雕塑形态建筑</h3></div><p>在建筑内部行走并寻找溯源标记；每个标记对应参与当前建筑融合的一件历史雕塑。</p></div>
+          <div class="walkthrough-layout">
+            <div id="walkthroughViewport" class="walkthrough-viewport">
+              <canvas id="walkthroughCanvas" width="1440" height="900" aria-label="雕塑形态建筑第一视角"></canvas>
+              <div class="walkthrough-crosshair" aria-hidden="true"></div>
+              <div id="walkthroughHotspots" class="walkthrough-hotspots" aria-label="雕塑部件溯源标记"></div>
+              <div class="walkthrough-status"><strong id="walkthroughModelLabel">等待模型</strong><span id="walkthroughPosition">X 0.0 · Z 0.0</span></div>
+              <div class="walkthrough-pad" aria-label="行走控制"><button type="button" data-walk-key="w">W</button><button type="button" data-walk-key="a">A</button><button type="button" data-walk-key="s">S</button><button type="button" data-walk-key="d">D</button></div>
+              <div class="walkthrough-help">W A S D 行走 · 拖动画面转向 · 点击圆形标记查看来源</div>
+            </div>
+            <aside id="walkthroughInfo" class="walkthrough-info">
+              <span>SCULPTURE TRACE</span><h4>寻找建筑中的雕塑部件</h4><p>靠近青色溯源标记后点击，即可查看对应雕塑的名称、年代、材料和被转译的形态特征。</p><dl><div><dt>当前画作</dt><dd id="walkthroughArtwork">—</dd></div><div><dt>融合模型</dt><dd id="walkthroughFusion">—</dd></div><div><dt>可发现部件</dt><dd id="walkthroughCount">—</dd></div></dl>
+              <div id="walkthroughSourceCard" class="walkthrough-source-card" hidden><img id="walkthroughSourceImage" alt=""><div><span id="walkthroughSourceId">—</span><h5 id="walkthroughSourceTitle">—</h5><p id="walkthroughSourceMeta">—</p><strong id="walkthroughSourceTrait">—</strong><a id="walkthroughSourceLink" href="sculpture-corpus.html">在雕塑数据库中查看</a></div></div>
+              <button id="walkthroughReset" type="button">回到入口</button>
+            </aside>
+          </div>
+        </section>
+
+        <section id="collectiveStage" class="collective-stage" data-flow-anchor="7" data-stage-label="08 / COLLECTIVE SCULPTURE SPACE" aria-labelledby="collectiveTitle" hidden>
+          <div class="collective-heading">
+            <div><span>15 MODELS / ONE INTERACTIVE FIELD</span><h3 id="collectiveTitle">Collective Sculpture Architecture Atlas</h3></div>
+            <p>Fifteen sculpture-derived architectures occupy one shared field. Their position follows a concealed golden spiral; chronology, composition and source sculpture remain individually traceable.</p>
+          </div>
+          <section class="outcome-matrix" aria-labelledby="outcome-matrix-title">
+            <header><span>FINAL OUTCOME MATRIX</span><h4 id="outcome-matrix-title">One research chain, five inspectable outputs.</h4><p>Open each result directly; every outcome retains a traceable link to its artwork and sculpture inputs.</p></header>
+            <div>
+              <button type="button" data-outcome-target="architecture"><span>01 / MODEL</span><b>3D Architecture</b><small>Rotatable complete building</small></button>
+              <button type="button" data-outcome-target="sculpture"><span>02 / FUSION</span><b>Sculpture Architecture</b><small>Matched historical forms</small></button>
+              <button type="button" data-outcome-target="walk"><span>03 / IMMERSIVE</span><b>First-Person Trace</b><small>Walk and reveal sources</small></button>
+              <button type="button" data-outcome-target="atlas"><span>04 / COLLECTIVE</span><b>Architecture Atlas</b><small>1–15 buildings in one field</small></button>
+              <button type="button" data-outcome-target="sound"><span>05 / SONIC</span><b>Live φ Score</b><small>Architecture becomes music</small></button>
+            </div>
+          </section>
+          <div class="collective-toolbar" aria-label="Collective space controls">
+            <div class="collective-layout-switch" role="group" aria-label="Spatial arrangement">
+              <button type="button" class="active" data-collective-layout="spiral">Golden Field</button>
+              <button type="button" data-collective-layout="chronology">Chronological Promenade</button>
+            </div>
+            <label>Buildings in Field <input id="collectiveTimeline" type="range" min="1" max="15" value="15"><output id="collectiveTimelineOutput">15 / 15</output></label>
+            <button id="collectiveReset" type="button">Reset View</button>
+          </div>
+          <div class="collective-layout">
+            <div id="collectiveViewport" class="collective-viewport">
+              <canvas id="collectiveCanvas" width="1440" height="900" aria-label="Interactive field containing fifteen sculpture-derived architecture models"></canvas>
+              <div id="collectiveLabels" class="collective-labels" aria-hidden="true" hidden></div>
+              <div class="collective-status"><strong id="collectiveLoadStatus">Loading 0 / 15 models</strong><span>Drag to orbit · Wheel to zoom · Select a building</span></div>
+              <div class="collective-compass" aria-hidden="true"><i></i><span>φ FIELD</span></div>
+            </div>
+            <aside class="collective-info" aria-live="polite">
+              <span id="collectiveWorkId">F-01 / W-01</span>
+              <h4 id="collectiveWorkTitle">The Birth of Venus</h4>
+              <img id="collectiveWorkImage" src="assets/artworks/birth-of-venus.jpg" alt="Selected source artwork">
+              <p id="collectiveWorkInheritance">Sculptural erosion, folds and voids fused into an inhabitable porous shell.</p>
+              <dl>
+                <div><dt>Artwork Date</dt><dd id="collectiveWorkYear">c. 1485</dd></div>
+                <div><dt>Sculpture Sources</dt><dd id="collectiveWorkSources">12 models</dd></div>
+                <div><dt>Field Position</dt><dd id="collectiveWorkPosition">φ-01 / Core</dd></div>
+              </dl>
+              <div class="collective-actions"><button id="collectiveIsolate" type="button">Isolate 3D Model</button><button id="collectiveEnter" type="button">Enter First Person</button></div>
+            </aside>
+          </div>
+          <section class="sonic-field" aria-labelledby="sonicFieldTitle">
+            <div class="sonic-field-heading">
+              <div><span>NEW OUTPUT / SPATIAL SONIFICATION</span><h3 id="sonicFieldTitle">φ Sonic Field · Architecture as a Live Score</h3></div>
+              <p>The selected buildings become a playable ensemble. Golden-field radius controls pitch, position controls stereo space, and each source artwork's composition fingerprint shapes rhythm and timbre.</p>
+            </div>
+            <div class="ensemble-selector" aria-labelledby="ensembleSelectorTitle">
+              <div class="ensemble-selector-copy">
+                <span>ENSEMBLE SIZE</span>
+                <strong id="ensembleSelectorTitle"><output id="ensembleCountOutput">15</output> buildings in the field</strong>
+                <p>Choose how many architectures are visible, compared and performed. The 3D atlas and live score update together.</p>
+              </div>
+              <div class="ensemble-selector-controls">
+                <div class="ensemble-presets" role="group" aria-label="Building count presets">
+                  <button type="button" data-ensemble-count="3">03</button>
+                  <button type="button" data-ensemble-count="5">05</button>
+                  <button type="button" data-ensemble-count="8">08</button>
+                  <button type="button" data-ensemble-count="10">10</button>
+                  <button type="button" class="active" data-ensemble-count="15" aria-pressed="true">15</button>
+                </div>
+                <label for="ensembleCount"><span>Exact count</span><input id="ensembleCount" type="range" min="1" max="15" value="15"><output id="ensembleCountFraction">15 / 15</output></label>
+              </div>
+            </div>
+            <div class="sonic-console">
+              <div class="sonic-score-wrap">
+                <canvas id="sonicScoreCanvas" width="1200" height="470" aria-label="Interactive musical score generated from the collective architecture field"></canvas>
+                <div class="sonic-score-status"><strong id="sonicNowPlaying">READY / SELECT A BUILDING</strong><span>Click a node to hear its architectural voice</span></div>
+              </div>
+              <aside class="sonic-controls">
+                <div class="sonic-transport" role="group" aria-label="Sonic field transport">
+                  <button id="sonicPlay" type="button" aria-pressed="false">Play Atlas</button>
+                  <button id="sonicStop" type="button" disabled>Stop</button>
+                  <button id="sonicStep" type="button">Play Selected Building</button>
+                </div>
+                <label>Tempo <input id="sonicTempo" type="range" min="52" max="132" value="82"><output id="sonicTempoOutput">82 BPM</output></label>
+                <label>Harmonic Field <select id="sonicScale"><option value="pentatonic">φ Pentatonic</option><option value="dorian">Dorian Promenade</option><option value="whole">Whole-Tone Shell</option></select></label>
+                <dl class="sonic-readout">
+                  <div><dt>Selected Voice</dt><dd id="sonicVoiceId">F-01 / W-01</dd></div>
+                  <div><dt>Generated Pitch</dt><dd id="sonicPitch">A3 · R 0.0</dd></div>
+                  <div><dt>Spatial Rule</dt><dd id="sonicRule">Core anchor / centred field</dd></div>
+                </dl>
+                <p class="sonic-note">Headphones recommended. Audio is generated live in the browser; no recording is uploaded.</p>
+              </aside>
+            </div>
+          </section>
+        </section>
+
+      </section>
+    </aside>
+  </main>
+
+  <nav class="flow-footer-nav" aria-label="页面前后导航">
+    <button id="flowPrevious" type="button"><span>上一步</span><small id="flowPreviousLabel">—</small></button>
+    <div class="flow-current"><span id="flowCounter">01 / 08</span><strong id="flowCurrentTitle">数据集与主画作</strong><i><b id="flowProgressBar"></b></i></div>
+    <button id="flowNext" type="button"><span>下一步</span><small id="flowNextLabel">关系提取</small></button>
+  </nav>
+
+  <footer class="lab-footer">
+    <span>1.618之外 / THE CROOKED TWIN</span>
+    <span>DATA → RELATION → SPACE</span>
+  </footer>
+  <section id="artworkDatabaseOverview" class="database-overview" role="dialog" aria-modal="true" aria-labelledby="artworkOverviewTitle" hidden>
+    <header class="database-overview-header">
+      <div><span>ARTWORK CORPUS / COMPLETE VIEW</span><h2 id="artworkOverviewTitle">All 300 Artwork Images</h2></div>
+      <p>One-screen atlas · select an image to inspect its record</p>
+      <button id="closeArtworkOverview" type="button">Close Overview</button>
+    </header>
+    <div id="artworkOverviewGrid" class="database-overview-grid artwork-overview-grid" aria-label="All artwork images"></div>
+  </section>
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="data/artworks-300.js?v=91"></script>
+  <script src="app.js?v=115"></script>
+  <script src="interaction-feedback.js?v=5"></script>
+  <script src="english-ui.js?v=112"></script>
+</body>
+</html>

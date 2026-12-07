@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>画作分析 · PHI / SONIC ASSEMBLAGE</title>
+  <link rel="stylesheet" href="styles-v2.css?v=1">
+  <link rel="stylesheet" href="real-parts.css?v=1">
+</head>
+<body>
+  <header class="site-nav sticky"><a class="brand" href="index.html">φ / SONIC ASSEMBLAGE</a><nav><a href="lab.html">返回数据库</a><span id="analysisHeader">ANALYSIS / —</span></nav></header>
+  <main class="analysis-shell">
+    <section class="analysis-hero"><div><p class="kicker">PAINTING-SPECIFIC ANALYSIS</p><h1 id="workTitle">—</h1><p id="workMeta">—</p></div><div class="analysis-stepper"><span class="active">画作</span><i></i><span>黄金构图</span><i></i><span>音乐</span><i></i><span>构件匹配</span><i></i><span>组合</span></div></section>
+    <section class="dual-analysis">
+      <figure class="work-frame"><figcaption><span>01 / ORIGINAL</span><b>原始画作</b></figcaption><img id="workImage" alt=""><a id="workSource" target="_blank" rel="noreferrer">公版图像来源</a></figure>
+      <figure class="work-frame phi-frame"><figcaption><span>02 / φ ANALYSIS</span><b>黄金关系独立图层</b></figcaption><div class="phi-canvas"><img id="analysisImage" alt=""><svg id="phiOverlay" viewBox="0 0 1000 760" preserveAspectRatio="none"></svg></div><div class="phi-legend"><span>黄金矩形</span><span>主焦点</span><span>轮廓方向</span></div></figure>
+    </section>
+    <section class="analysis-block">
+      <div class="section-title"><div><span>03 / SONIC ORGANISATION</span><h2>为这幅画选择时间结构</h2></div><p>五个音乐候选构成五条联合样本。音乐控制部件出现次序、重复间距、层高变化和空间停顿。</p></div>
+      <div id="musicCandidates" class="music-candidates"></div>
+    </section>
+    <section class="analysis-block">
+      <div class="section-title"><div><span>04 / EIGHT TARGET GEOMETRIES</span><h2>黄金构图生成的八类目标形状</h2></div><p>这些形状是匹配条件，而不是最终建筑。切换音乐只改变组合时序，不篡改画作的空间骨架。</p></div>
+      <div id="shapeAtlas" class="shape-atlas"></div>
+    </section>
+    <section class="analysis-block component-block">
+      <div class="section-title"><div><span>05 / HISTORICAL PART RETRIEVAL</span><h2>同时期建筑部件匹配</h2></div><p>系统比较轮廓、曲率、长宽比、对称性与结构方向，选出每一类最接近的部件原型。</p></div>
+      <div id="componentMatches" class="component-matches"></div>
+    </section>
+    <section class="assembly-block">
+      <div class="assembly-copy"><span>06 / ASSEMBLY PREVIEW</span><h2>从匹配部件到新建筑</h2><p id="assemblyText">—</p><div id="lineageList" class="lineage-list"></div></div>
+      <div class="assembly-stage"><svg id="assemblySvg" viewBox="0 0 900 620" role="img" aria-label="匹配部件组合形成的建筑预览"></svg><div class="assembly-caption"><span id="assemblyName">—</span><b id="assemblyScore">—</b></div></div>
+    </section>
+  </main>
+  <div id="audioDock" class="audio-dock" hidden><span class="audio-pulse"></span><div><small>NOW SYNTHESIZING</small><strong id="audioTitle">—</strong></div><button id="stopAudio" type="button">停止</button></div>
+  <script src="data-v2.js?v=1"></script><script src="analysis-v2.js?v=1"></script><script src="interaction-feedback.js?v=2"></script><script src="english-ui.js?v=101"></script>
+</body>
+</html>

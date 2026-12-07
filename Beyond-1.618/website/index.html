@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="1.618之外：研究理想比例与真实观看之间偏差的计算设计实验。">
+  <title>1.618之外</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="landing-page">
+  <main class="landing" aria-labelledby="landing-title">
+    <header class="landing-header">
+      <a class="wordmark" href="index.html" aria-label="1.618之外首页">φ / 1.618</a>
+      <p>COMPUTATIONAL DESIGN STUDY</p>
+    </header>
+
+    <section class="landing-content">
+      <canvas id="phiCanvas" class="phi-canvas" aria-hidden="true"></canvas>
+      <div class="depth-meter" aria-hidden="true"><span>CAMERA DEPTH</span><i></i><b id="depthValue">000</b></div>
+      <div class="glass-status" aria-hidden="true"><span>φ FIELD ACTIVE</span><span>SCROLL TO ENTER</span></div>
+      <div class="landing-copy">
+        <p class="eyebrow">THE CROOKED TWIN</p>
+        <h1 id="landing-title">1.618 <span>之外</span></h1>
+        <p class="landing-statement">理想比例并不生产美。<br>偏离、观看与冲突才生产空间。</p>
+      </div>
+
+      <div id="ratioFigure" class="ratio-figure" aria-hidden="true">
+        <svg viewBox="0 0 800 650" role="img">
+          <defs>
+            <linearGradient id="spiralGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68c8d0"/><stop offset=".5" stop-color="#c99e35"/><stop offset="1" stop-color="#d84b9b"/></linearGradient>
+            <radialGradient id="particleGradient"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#d84b9b"/><stop offset="1" stop-color="#d84b9b" stop-opacity="0"/></radialGradient>
+            <filter id="spiralGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <g class="spiral-scene">
+            <g class="ratio-recursion">
+              <rect class="ratio-frame r1" x="102" y="48" width="596" height="506"></rect>
+              <rect class="ratio-frame r2" x="330" y="48" width="368" height="313"></rect>
+              <rect class="ratio-frame r3" x="470" y="168" width="228" height="193"></rect>
+              <rect class="ratio-frame r4" x="470" y="242" width="141" height="119"></rect>
+            </g>
+            <path class="ratio-grid" d="M330 48V554M102 361H698M470 48V361M330 168H698M611 168V361M470 242H698"></path>
+            <g class="ratio-orbit">
+              <ellipse cx="422" cy="308" rx="286" ry="207"></ellipse>
+              <ellipse cx="422" cy="308" rx="224" ry="284" transform="rotate(57 422 308)"></ellipse>
+            </g>
+            <path class="spiral-aura" d="M490 330C490 125 720 125 720 330C720 560 430 560 430 270C430 40 170 40 170 300C170 555 390 620 560 525"></path>
+            <path id="goldenSpiral" class="ratio-spiral" d="M490 330C490 125 720 125 720 330C720 560 430 560 430 270C430 40 170 40 170 300C170 555 390 620 560 525"></path>
+            <path class="ratio-spiral echo echo-one" d="M490 330C490 125 720 125 720 330C720 560 430 560 430 270C430 40 170 40 170 300C170 555 390 620 560 525"></path>
+            <path class="ratio-spiral echo echo-two" d="M490 330C490 125 720 125 720 330C720 560 430 560 430 270C430 40 170 40 170 300C170 555 390 620 560 525"></path>
+            <g class="ratio-crosshair"><circle cx="490" cy="330" r="17"></circle><path d="M452 330H528M490 292V368"></path></g>
+            <circle id="spiralTraveller" class="spiral-traveller" r="17"></circle>
+            <circle id="spiralCore" class="spiral-core" r="4"></circle>
+            <g class="ratio-data"><text x="112" y="578">φ = 1.6180339887</text><text x="550" y="94">RECURSION / 08</text><text x="552" y="112">LIVE GEOMETRY</text></g>
+          </g>
+        </svg>
+      </div>
+
+      <a class="enter-link glass-link" href="lab.html">
+        <span>进入构图实验室</span>
+        <span class="enter-mark" aria-hidden="true">＋</span>
+      </a>
+    </section>
+
+    <footer class="landing-footer">
+      <p>PAINTING / GAZE / DEVIATION / SPACE</p>
+      <p>RESEARCH PROTOTYPE · 2026</p>
+    </footer>
+  </main>
+  <script src="landing.js?v=2"></script>
+  <script src="interaction-feedback.js?v=2"></script>
+  <script src="english-ui.js?v=101"></script>
+</body>
+</html>
